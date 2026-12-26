@@ -214,5 +214,103 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
-  }
+  },
+  {
+      "id": "rs-sara",
+      "platform": "web",
+      "profile": "Beginner, 23, reads Arabic only, never followed a workout program, does not know gym terms.",
+      "goal": "From the first screen, choose her training days and a split, then explain in her own words what she will do today. Note every word she did not understand.",
+      "locale": "ar-SA",
+      "geo": [
+        24.7136,
+        46.6753
+      ],
+      "device": {
+        "name": "iPhone SE, Safari (WebKit)",
+        "emulate": "iPhone SE",
+        "theme": "light"
+      }
+    },
+  {
+      "id": "rs-faisal",
+      "platform": "web",
+      "profile": "Regular lifter, 29, reads Arabic, logs with one thumb between sets, impatient.",
+      "goal": "Create a schedule, start today's session (or any session), log at least four sets with changed weight and reps, correct one logged set, use the rest timer, finish, and check the summary and the progress screen.",
+      "locale": "ar-SA",
+      "geo": [
+        24.7136,
+        46.6753
+      ],
+      "device": {
+        "name": "Pixel 7, Chrome (Chromium)",
+        "emulate": "Pixel 7",
+        "theme": "dark"
+      }
+    },
+  {
+      "id": "rs-nasser",
+      "platform": "web",
+      "profile": "Advanced lifter, 36, reads Arabic, exact about his program.",
+      "goal": "Build a schedule, then edit one day: add an exercise, add warm-up sets, turn a set into a drop set, link two exercises as a superset, change rest time and rep range. Check that every change is still there after leaving and reopening the day.",
+      "locale": "ar-SA",
+      "geo": [
+        24.7136,
+        46.6753
+      ],
+      "device": {
+        "name": "iPhone 15 Pro Max, Safari (WebKit)",
+        "emulate": "iPhone 15 Pro Max",
+        "theme": "light"
+      }
+    },
+  {
+      "id": "rs-huda",
+      "platform": "web",
+      "profile": "Teacher, 58, reads Arabic, weak eyesight, dizzy from motion, increased contrast and reduced motion on.",
+      "goal": "Create a two-day schedule, open three exercises in the library and see how they are done, then open the calendar and move a planned session to another day.",
+      "locale": "ar-SA",
+      "geo": [
+        24.7136,
+        46.6753
+      ],
+      "device": {
+        "name": "Galaxy S24, Chrome (Chromium)",
+        "emulate": "Galaxy S24",
+        "theme": "light",
+        "reduce_motion": true,
+        "increase_contrast": true
+      }
+    },
+  {
+      "id": "rs-omar",
+      "platform": "web",
+      "profile": "Software tester, 31, reads Arabic, tries odd input everywhere.",
+      "goal": "Create a schedule, then try to break the app: zero, negative, huge, decimal and Arabic-digit weights and reps, very long and mixed Arabic-English names for days and custom exercises, back and reload in the middle of a session, body weight entries. Report anything lost, wrong or accepted without sense.",
+      "locale": "ar-SA",
+      "geo": [
+        24.7136,
+        46.6753
+      ],
+      "device": {
+        "name": "iPhone 15, Safari (WebKit)",
+        "emulate": "iPhone 15",
+        "theme": "dark"
+      }
+    },
+  {
+      "id": "rs-mia",
+      "platform": "web",
+      "profile": "Nurse, 34, reads English only, opens the app and finds it in Arabic.",
+      "goal": "Find how to switch the app to English, then create a schedule, start a session and log two sets. Report any Arabic text left, clumsy English or layout that still flows right to left.",
+      "locale": "en-US",
+      "geo": [
+        24.7136,
+        46.6753
+      ],
+      "device": {
+        "name": "Pixel 7, Chrome (Chromium)",
+        "emulate": "Pixel 7",
+        "theme": "light"
+      }
+    }
 ]
