@@ -219,7 +219,7 @@
       "id": "rs-sara",
       "platform": "web",
       "profile": "Beginner, 23, reads Arabic only, never followed a workout program, does not know gym terms.",
-      "goal": "From the first screen, choose her training days and a split, then explain in her own words what she will do today. Note every word she did not understand.",
+      "goal": "From the first screen, choose her training days and a split, then explain in her own words what she will do today. Then find out what she has to do on two other days of this week, without help. Note every word she did not understand and every place she looked in first and did not find it.",
       "locale": "ar-SA",
       "geo": [
         24.7136,
@@ -235,7 +235,7 @@
       "id": "rs-faisal",
       "platform": "web",
       "profile": "Regular lifter, 29, reads Arabic, logs with one thumb between sets, impatient.",
-      "goal": "Create a schedule, start today's session (or any session), log at least four sets with changed weight and reps, correct one logged set, use the rest timer, finish, and check the summary and the progress screen.",
+      "goal": "Create a schedule and put a run on today's weekday next to the weights. Do a weights session: log three sets, correct one, finish. Then start the run, watch the time, leave the screen, reload the page, come back, finish the run, correct its minutes and save. Check that today, the week and the progress screen count both.",
       "locale": "ar-SA",
       "geo": [
         24.7136,
@@ -251,7 +251,7 @@
       "id": "rs-nasser",
       "platform": "web",
       "profile": "Advanced lifter, 36, reads Arabic, exact about his program.",
-      "goal": "Build a schedule, then edit one day: add an exercise, add warm-up sets, turn a set into a drop set, link two exercises as a superset, change rest time and rep range. Check that every change is still there after leaving and reopening the day.",
+      "goal": "Build a schedule with weights on four days, add boxing and a brisk walk on other days, and leave one day empty. In the settings choose the look called المألوف. On the today screen touch every date of the week strip one by one and compare what it shows with the week screen: names, number of exercises, sets, rests, the empty day. Then go back to today.",
       "locale": "ar-SA",
       "geo": [
         24.7136,
@@ -267,7 +267,7 @@
       "id": "rs-huda",
       "platform": "web",
       "profile": "Teacher, 58, reads Arabic, weak eyesight, dizzy from motion, increased contrast and reduced motion on.",
-      "goal": "Create a two-day schedule, open three exercises in the library and see how they are done, then open the calendar and move a planned session to another day.",
+      "goal": "She does not lift. Create a week with brisk walks on three days. In the settings choose the look called المألوف. Start a walk now, read the running time, finish it after about two minutes and say how it felt. Then look at what she has on two other dates and move one planned walk to another day.",
       "locale": "ar-SA",
       "geo": [
         24.7136,
@@ -285,7 +285,7 @@
       "id": "rs-omar",
       "platform": "web",
       "profile": "Software tester, 31, reads Arabic, tries odd input everywhere.",
-      "goal": "Create a schedule, then try to break the app: zero, negative, huge, decimal and Arabic-digit weights and reps, very long and mixed Arabic-English names for days and custom exercises, back and reload in the middle of a session, body weight entries. Report anything lost, wrong or accepted without sense.",
+      "goal": "Create a schedule with a sport on today's weekday, then try to break the timing of a sport: double taps on start and finish, start another sport or a weights session while one runs, reload and back while it runs, cancel and undo, change the language, the look and the theme while it runs, finish with 0, negative, huge, decimal and Arabic-digit minutes and distance, very long and mixed Arabic-English names for his own sport. Report anything lost, counted twice, wrong or accepted without sense.",
       "locale": "ar-SA",
       "geo": [
         24.7136,
@@ -301,7 +301,7 @@
       "id": "rs-mia",
       "platform": "web",
       "profile": "Nurse, 34, reads English only, opens the app and finds it in Arabic.",
-      "goal": "Find how to switch the app to English, then create a schedule, start a session and log two sets. Report any Arabic text left, clumsy English or layout that still flows right to left.",
+      "goal": "Find how to switch the app to English, choose the look called Familiar, then create a schedule. She plays padel, which is not in the list of sports: start it now, let it run for a minute, finish it and save. Then touch other dates of the week on the today screen. Report any Arabic text left, clumsy English or layout that still flows right to left.",
       "locale": "en-US",
       "geo": [
         24.7136,

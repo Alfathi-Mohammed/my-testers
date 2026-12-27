@@ -42,16 +42,21 @@ Web (the site in the phone's browser)
 - Write everything under `results/<persona>/`. Nothing else.
 
 ## The app under test
-A workout tracker used in a phone's browser. Arabic comes first, right to left; English is in the
-settings. It has no account: do not look for a sign-up. Everything is stored in this browser, so it
-starts empty for you. "جولة" is a set, "حصة" is a session, "باقي" is reps in reserve.
+A weekly training schedule used in a phone's browser: weights, and any other sport (walking, running,
+boxing, tennis, or a name you type). Arabic comes first, right to left; English is in the settings.
+There are two looks in the settings, الفسيفساء (Mosaic, the first one you see) and المألوف (Familiar).
+It has no account: do not look for a sign-up. Everything is stored in this browser, so it starts empty
+for you. "جولة" is a set, "حصة" is a weights session, "باقي" is reps in reserve.
+
+A sport can be started, timed and finished, or marked as done without timing. Time here is real time:
+one or two minutes are enough (`sleep 60` waits a minute), and the shortest length it saves is 1 minute.
 
 Out of scope: installing the app, turning on notifications, choosing or saving files (backup and
 import), and anything outside this site. Do not start those. Do not send many requests on purpose.
 
 ## What to check
 1. First launch and setup until there is a schedule.
-2. The persona's goal (personas.json, `goal`). It is the main part of the test.
+2. The persona's goal (personas.json, `goal`). It is the main part of the test. Do the first setup quickly.
 3. Layout on THIS screen: cut text, buttons under the fixed bottom bar, sideways scrolling, wrong
    direction or order of text, numbers and arrows in Arabic, contrast in dark mode.
 4. Data: what was entered is still there and correct after going back and after `reload`.
